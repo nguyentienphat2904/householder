@@ -4,8 +4,8 @@ import matplotlib.pyplot as plt
 from PIL import Image
 import plotly.graph_objects as go
 
-from qr import householder_qr
-from compression import (
+from src.qr import householder_qr
+from src.compression import (
     low_rank_approximation,
     relative_error,
     compression_ratio
